@@ -7,3 +7,23 @@ verify.js
 shots/
 character/preview.html
 character/preview.png
+
+# Added before GitHub sync
+.env
+.env.*
+!.env.example
+!.env.template
+.venv/
+venv/
+target/
+.next/
+dist/
+build/
+__pycache__/
+.cache/
+.uv-cache/
+installer/Output/*.exe
+data/stt/
+eclipse-java-*/
+C*AppDataLocalTemp*
+demo-workspace*/
