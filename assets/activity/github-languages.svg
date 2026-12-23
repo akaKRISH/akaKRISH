@@ -6,31 +6,31 @@
   <text x="396" y="34" fill="#F5F0ED" font-size="11" text-anchor="end" opacity="0.7">@akaKRISH</text>
   <line x1="24" y1="87" x2="396" y2="87" stroke="#F5F0ED" stroke-opacity="0.14" />
   <line x1="24" y1="316" x2="396" y2="316" stroke="#F5F0ED" stroke-opacity="0.14" />
-  <text x="24" y="339" fill="#F5F0ED" font-size="10" opacity="0.65">Generated 22 Dec 2026, 13:13 UTC</text>
+  <text x="24" y="339" fill="#F5F0ED" font-size="10" opacity="0.65">Generated 23 Dec 2026, 12:54 UTC</text>
   <text x="24" y="57" fill="#F5F0ED" font-size="12" opacity="0.8">Code bytes, not proficiency</text>
   <text x="24" y="75" fill="#F5F0ED" font-size="10" opacity="0.6">All 17 owned public repositories; includes forks</text>
-  <rect x="24.000000" y="107" width="164.081259" height="8" fill="#F44984" opacity="1" />
-  <rect x="188.081259" y="107" width="85.194126" height="8" fill="#8B5CF6" opacity="1" />
-  <rect x="273.275384" y="107" width="60.976986" height="8" fill="#FF865A" opacity="1" />
-  <rect x="334.252370" y="107" width="21.338280" height="8" fill="#C9AE78" opacity="1" />
-  <rect x="355.590651" y="107" width="20.153379" height="8" fill="#F5F0ED" opacity="1" />
-  <rect x="375.744030" y="107" width="20.255970" height="8" fill="#F5F0ED" opacity="0.45" />
+  <rect x="24.000000" y="107" width="188.825112" height="8" fill="#F44984" opacity="1" />
+  <rect x="212.825112" y="107" width="75.803934" height="8" fill="#8B5CF6" opacity="1" />
+  <rect x="288.629045" y="107" width="53.284820" height="8" fill="#FF865A" opacity="1" />
+  <rect x="341.913865" y="107" width="18.646484" height="8" fill="#C9AE78" opacity="1" />
+  <rect x="360.560350" y="107" width="17.626750" height="8" fill="#F5F0ED" opacity="1" />
+  <rect x="378.187100" y="107" width="17.812900" height="8" fill="#F5F0ED" opacity="0.45" />
   <rect x="24" y="139" width="7" height="7" rx="2" fill="#F44984" opacity="1" />
   <text x="42" y="147" fill="#F5F0ED" font-size="12">Python</text>
-  <text x="396" y="147" fill="#F5F0ED" font-size="10" text-anchor="end" opacity="0.7">3,243,542 B (44.1%)</text>
+  <text x="396" y="147" fill="#F5F0ED" font-size="10" text-anchor="end" opacity="0.7">4,271,523 B (50.8%)</text>
   <rect x="24" y="166" width="7" height="7" rx="2" fill="#8B5CF6" opacity="1" />
   <text x="42" y="174" fill="#F5F0ED" font-size="12">TypeScript</text>
-  <text x="396" y="174" fill="#F5F0ED" font-size="10" text-anchor="end" opacity="0.7">1,684,109 B (22.9%)</text>
+  <text x="396" y="174" fill="#F5F0ED" font-size="10" text-anchor="end" opacity="0.7">1,714,805 B (20.4%)</text>
   <rect x="24" y="193" width="7" height="7" rx="2" fill="#FF865A" opacity="1" />
   <text x="42" y="201" fill="#F5F0ED" font-size="12">Rust</text>
-  <text x="396" y="201" fill="#F5F0ED" font-size="10" text-anchor="end" opacity="0.7">1,205,387 B (16.4%)</text>
+  <text x="396" y="201" fill="#F5F0ED" font-size="10" text-anchor="end" opacity="0.7">1,205,387 B (14.3%)</text>
   <rect x="24" y="220" width="7" height="7" rx="2" fill="#C9AE78" opacity="1" />
   <text x="42" y="228" fill="#F5F0ED" font-size="12">JavaScript</text>
-  <text x="396" y="228" fill="#F5F0ED" font-size="10" text-anchor="end" opacity="0.7">421,813 B (5.7%)</text>
+  <text x="396" y="228" fill="#F5F0ED" font-size="10" text-anchor="end" opacity="0.7">421,813 B (5.0%)</text>
   <rect x="24" y="247" width="7" height="7" rx="2" fill="#F5F0ED" opacity="1" />
   <text x="42" y="255" fill="#F5F0ED" font-size="12">HTML</text>
-  <text x="396" y="255" fill="#F5F0ED" font-size="10" text-anchor="end" opacity="0.7">398,390 B (5.4%)</text>
+  <text x="396" y="255" fill="#F5F0ED" font-size="10" text-anchor="end" opacity="0.7">398,745 B (4.7%)</text>
   <rect x="24" y="274" width="7" height="7" rx="2" fill="#F5F0ED" opacity="0.45" />
   <text x="42" y="282" fill="#F5F0ED" font-size="12">Other languages</text>
-  <text x="396" y="282" fill="#F5F0ED" font-size="10" text-anchor="end" opacity="0.7">400,418 B (5.4%)</text>
+  <text x="396" y="282" fill="#F5F0ED" font-size="10" text-anchor="end" opacity="0.7">402,956 B (4.8%)</text>
 </svg>
